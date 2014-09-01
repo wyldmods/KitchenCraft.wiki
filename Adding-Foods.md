@@ -24,7 +24,7 @@ This will give you a food ingame called "null". That's not very interesting thou
 
 4. isMeat - Whether the food is a meat. This is a boolean value (either true or false). If a food is defined to be meat, it will not have a seed or a plant generated for it, and it will be able to be fed to wolves.
 
-5. color - The color of the seed for this food. If a seed is generated for this food, it will have the color defined here. The color is an int-converted hex value of 0xRRGGBB. Don't know what that means? Well, basically, you define a hex number to have 6 digits, and separate up those 6 digits into three values that make up a color. For help on defining colors, see here.
+5. color - The color of the seed for this food. If a seed is generated for this food, it will have the color defined here. The color is an int-converted hex value of 0xRRGGBB. Don't know what that means? Well, basically, you define a hex number to have 6 digits, and separate up those 6 digits into three values that make up a color. For help on defining colors, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color).
 
 6. makeSeed - If this food is not a meat, you can define this value to false and a seed will not be generated. Useful for things like fruit that you may want to drop from leaves, but not be grown in the ground. This is a boolean value.
 
