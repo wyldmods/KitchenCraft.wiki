@@ -1,0 +1,4 @@
+- Adding foods
+- Adding smelting recipes
+- Adding crafting recipes
+- Adding icons and localizations
