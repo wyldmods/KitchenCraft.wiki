@@ -3,7 +3,8 @@
     * [Adding foods](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Foods)
       * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
       * [Adding foods - Advanced](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods)
-    * Adding smelting recipes
+    * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
+    * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
     * Adding crafting recipes
       * Adding shaped recipes
       * Adding shapeless recipes
