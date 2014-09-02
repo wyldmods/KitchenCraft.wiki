@@ -10,7 +10,7 @@ Shaped recipes have two values.
 
 1. input - This is a 2D string array for items, meaning it is defined as `[["item1", "item2"], ["item3", "item4"]]`.
 
-2. output = This is a string representing the output of the recipe.
+2. output - This is a string representing the output of the recipe.
 
 To add a shaped recipe, you must define a grid of items to use. For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item).
 
