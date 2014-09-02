@@ -1,4 +1,4 @@
-### [KitchenCraft](https://github.com/wyldmods/KitchenCraft/wiki/Home)
+**[KitchenCraft](https://github.com/wyldmods/KitchenCraft/wiki/Home)**
   * [Foods](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft---Foods)
     * [Adding foods](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Foods)
     * Adding smelting recipes
