@@ -1,0 +1,1 @@
+The RF Oven is a further upgraded oven that runs on RF power. It is 2x as fast as a regular oven (by default) making it 5x faster than a vanilla furnace. It will consume 80RF/t when active (by default).
