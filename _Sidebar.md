@@ -1,4 +1,6 @@
 **[KitchenCraft](https://github.com/wyldmods/KitchenCraft/wiki/Home)**
+
+___
   * [Foods](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Foods)
     * [Adding foods](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Foods)
       * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
@@ -9,6 +11,8 @@
       * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
       * [Adding shapeless recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shapeless-Recipes)
     * [Json Tips and Tricks](https://github.com/wyldmods/KitchenCraft/wiki/JSON-Tips-and-Tricks)
+
+___
   * [Machines](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Machines)
     * Oven
       * RF Oven
