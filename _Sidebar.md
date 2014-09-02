@@ -14,6 +14,6 @@ ___
 
 ___
   * [Machines](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Machines)
-    * Oven
-      * RF Oven
+    * [Oven](https://github.com/wyldmods/KitchenCraft/wiki/Oven)
+      * [RF Oven](https://github.com/wyldmods/KitchenCraft/wiki/RF-Oven)
     * Pot (NYI)
