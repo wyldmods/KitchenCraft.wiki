@@ -1,9 +1,9 @@
 When you first launch the game, your shapelessRecipeAdditions.json file will look like this:
 
     {"recipes":
-        [
+        [{
                 
-        ]
+        }]
     }
 
 Shapeless recipes have three values.
@@ -14,7 +14,7 @@ Shapeless recipes have three values.
 
 3. outputAmount - This is an integer for the amount of items this recipe outputs.
 
-For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item).
+For help defining items, see [here]().
 
 Here is an example of a recipe that takes 2 iron ingot and turns it into 1 gold ingot:
 
