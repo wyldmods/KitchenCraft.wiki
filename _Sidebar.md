@@ -10,6 +10,7 @@ ___
     * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
       * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
       * [Adding shapeless recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shapeless-Recipes)
+    * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
     * [Json Tips and Tricks](https://github.com/wyldmods/KitchenCraft/wiki/JSON-Tips-and-Tricks)
 
 ___
