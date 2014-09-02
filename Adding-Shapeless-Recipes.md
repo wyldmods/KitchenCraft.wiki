@@ -20,8 +20,10 @@ Here is an example of a recipe that takes 2 iron ingot and turns it into 1 gold 
 
     {"recipes":
         [
-            "input":["ingotIron", "ingotIron"],
-            "output":["ingotGold"] 
+            {
+                "input":["ingotIron", "ingotIron"],
+                "output":["ingotGold"]
+            }
         ]
     }
 
