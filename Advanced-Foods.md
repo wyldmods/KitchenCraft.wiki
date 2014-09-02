@@ -1,4 +1,4 @@
-So, you think you've mastered the basic foods, huh? Alright, well here' some more complicated things you can do to further customize your foods.
+So, you think you've mastered the basic foods, huh? Alright, well here's some more complicated things you can do to further customize your foods.
 
 These values allow you to define what the foods drop from (blocks and entities) and how many drop.
 
