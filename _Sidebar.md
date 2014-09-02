@@ -12,6 +12,7 @@ ___
       * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
       * [Adding shapeless recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shapeless-Recipes)
     * [Json Tips and Tricks](https://github.com/wyldmods/KitchenCraft/wiki/JSON-Tips-and-Tricks)
+    * [Commands](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Foods-Commands)
 
 ___
   * [Machines](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Machines)
