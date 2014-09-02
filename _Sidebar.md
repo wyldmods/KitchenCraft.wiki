@@ -3,9 +3,9 @@
 ___
   * [Foods](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Foods)
     * [Adding foods](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Foods)
-      * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
       * [Adding foods - Advanced](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods)
-    * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
+      * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
+      * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
     * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
     * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
     * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
