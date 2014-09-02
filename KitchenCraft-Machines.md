@@ -2,6 +2,6 @@ The machines part of KitchenCraft offers some unique blocks to enhance the cooki
 
 Currently, those blocks include: 
 
-- Oven
-- RF Oven
+- [Oven](https://github.com/wyldmods/KitchenCraft/wiki/Oven)
+- [RF Oven](https://github.com/wyldmods/KitchenCraft/wiki/RF-Oven)
 - Pot (WIP/NYI)
