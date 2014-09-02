@@ -2,9 +2,9 @@ So, you think you've mastered the basic foods, huh? Alright, well here's some mo
 
 These values allow you to define what the foods drop from (blocks and entities) and how many drop.
 
-The following values are string arrays, meaning they are defined as such:
+The following values are string arrays, meaning they are defined as such (where name is animals or blocks):
 
-    "[name]": ["value1", "value2"]
+    "name": ["value1", "value2"]
 
 
 1. animals - An array of the names of entities that this food drops from. This uses the entity's simple name, such as "Pig", or "Sheep", or "CaveSpider".
