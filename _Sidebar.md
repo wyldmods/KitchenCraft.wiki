@@ -6,7 +6,7 @@
     * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
     * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
     * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
-      * Adding shaped recipes
+      * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
       * Adding shapeless recipes
   * Machines
     * Oven
