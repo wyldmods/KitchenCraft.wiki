@@ -3,9 +3,9 @@ Smelting recipes are perhaps the simplest thing you can add, one thing turns int
 Your default smeltingAdditions.json file will look like this:
 
     {"smelting":
-        [{
+        [
                 
-        }]
+        ]
     }
 
 You define the recipes inside the brackets. There are 4 values a smelting recipe has:
