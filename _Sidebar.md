@@ -5,7 +5,7 @@
       * [Adding foods - Advanced](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods)
     * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
     * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
-    * Adding crafting recipes
+    * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
       * Adding shaped recipes
       * Adding shapeless recipes
   * Machines
