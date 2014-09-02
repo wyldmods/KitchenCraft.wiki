@@ -7,7 +7,7 @@
     * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
     * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
       * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
-      * Adding shapeless recipes
+      * [Adding shapeless recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shapeless-Recipes)
   * Machines
     * Oven
       * RF Oven
