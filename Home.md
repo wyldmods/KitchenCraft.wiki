@@ -4,6 +4,6 @@ KitchenCraft is a mod about food, and complete configurability. It allows you to
 
 KitchenCraft is divided into two mods, KitchenCraft-Foods, and KitchenCraft-Machines.\
 
-To go to the Foods wiki, click [here](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft---Foods).
+To go to the Foods wiki, click [here](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Foods).
 
-To go to the Machines wiki, click here.
+To go to the Machines wiki, click [here](https://github.com/wyldmods/KitchenCraft/wiki/KitchenCraft-Machines).
