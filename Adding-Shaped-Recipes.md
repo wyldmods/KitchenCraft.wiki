@@ -6,11 +6,13 @@ When you first launch the game, your shapedRecipeAdditions.json file will look l
         ]
     }
 
-Shaped recipes have two values.
+Shaped recipes have three values.
 
 1. input - This is a 2D string array for items, meaning it is defined as `[["item1", "item2"], ["item3", "item4"]]`.
 
 2. output - This is a string representing the output of the recipe.
+
+3. outputAmount - This is an integer for the amount of items this recipe outputs.
 
 To add a shaped recipe, you must define a grid of items to use. For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item).
 
