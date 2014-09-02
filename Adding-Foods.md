@@ -30,5 +30,6 @@ This will give you a food ingame called "null". That's not very interesting thou
 
 7. isEdible - Whether this food can be eaten. Useful for ingredient items (e.g. salt) that aren't edible, but you still want to be used in recipes. This is a boolean value.
 
+8. seedRecipe - Whether to generate a 1-to-1 food to seed recipe for this food. This is a boolean value.
 
 That's all the values for a basic food, but there are some more advanced ones for "dropped" types of food. For details on that, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods).
