@@ -6,11 +6,13 @@ When you first launch the game, your shapelessRecipeAdditions.json file will loo
         ]
     }
 
-Shapeless recipes have two values.
+Shapeless recipes have three values.
 
 1. input - This is a string array for items, meaning it is defined as `["item1", "item2"]`.
 
 2. output - This is a string representing the output of the recipe.
+
+3. outputAmount - This is an integer for the amount of items this recipe outputs.
 
 For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item).
 
