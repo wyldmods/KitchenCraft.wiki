@@ -3,9 +3,9 @@ Smelting recipes are perhaps the simplest thing you can add, one thing turns int
 Your default smeltingAdditions.json file will look like this:
 
     {"smelting":
-        [
+        [{
                 
-        ]
+        }]
     }
 
 You define the recipes inside the brackets. There are 4 values a smelting recipe has:
@@ -18,4 +18,4 @@ You define the recipes inside the brackets. There are 4 values a smelting recipe
 
 4. xp - An decimal value. The amount of xp this smelt will give the player.
 
-For help defining items by strings, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
+For help defining items by strings, see [here]()
