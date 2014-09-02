@@ -5,12 +5,12 @@ ___
     * [Adding foods](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Foods)
       * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
       * [Adding foods - Advanced](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods)
+    * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
     * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
     * [Adding smelting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Smelting-Recipes)
     * [Adding crafting recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Crafting-Recipes)
       * [Adding shaped recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes)
       * [Adding shapeless recipes](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shapeless-Recipes)
-    * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
     * [Json Tips and Tricks](https://github.com/wyldmods/KitchenCraft/wiki/JSON-Tips-and-Tricks)
 
 ___
