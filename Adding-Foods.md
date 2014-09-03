@@ -26,5 +26,7 @@ This will give you a food ingame called "null". That's not very interesting thou
 |  makeSeed |      Boolean     | If this food is not a meat, you can define this value to false and a seed will not be generated. Useful for things like fruit that you may want to drop from leaves, but not be grown in the ground. | true
 |  isEdible |      Boolean     | Whether this food can be eaten. Useful for ingredient items (e.g. salt) that aren't edible, but you still want to be used in recipes. | true
 | seedRecipe|      Boolean     | Whether to generate a 1-to-1 food to seed recipe for this food. | true
+|  isDrink  |      Boolean     | If this food is a drink. If this value is true, it will perform the drinking animation instead of eating. | false
+| isAlwaysEdible|  Boolean     | If this food is always edible. This means that it can be eaten even when the player is "full." | false
 
 That's all the values for a basic food, but there are some more advanced values for more customized foods. For details on that, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods).
