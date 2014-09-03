@@ -14,7 +14,7 @@ Shaped recipes have three values.
 |  output   |   String   | The output of the recipe. | **REQUIRED**
 |outputAmount|  Integer  | The amount of items this recipe outputs. | 1
 
-To add a shaped recipe, you must define a grid of items to use. For help defining items, see [here]().
+To add a shaped recipe, you must define a grid of items to use. For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item).
 
 Here is an example of a recipe that takes a 3x3 of iron ore to make a gold ore:
 
