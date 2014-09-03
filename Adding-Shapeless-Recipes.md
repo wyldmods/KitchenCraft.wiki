@@ -6,13 +6,13 @@ When you first launch the game, your shapelessRecipeAdditions.json file will loo
         ]
     }
 
-Shapeless recipes have three values.
+Shapeless recipes have these values:
 
-1. input - This is a string array for items, meaning it is defined as `["item1", "item2"]`.
-
-2. output - This is a string representing the output of the recipe.
-
-3. outputAmount - This is an integer for the amount of items this recipe outputs.
+|   Value   |    Type    |     Description    | Default |
+|-----------|:----------:|--------------------|:-------:|
+|   input   |String Array| The input grid of the recipe. This is an array for items, meaning it is defined as `["item1", "item2"]`. | **REQUIRED**
+|  output   |   String   | The output of the recipe. | **REQUIRED**
+|outputAmount| Integer   | The amount of items this recipe outputs. | 1
 
 For help defining items, see [here]().
 
