@@ -8,11 +8,11 @@ When you first launch the game, your shapedRecipeAdditions.json file will look l
 
 Shaped recipes have three values.
 
-1. input - This is a 2D string array for items, meaning it is defined as `[["item1", "item2"], ["item3", "item4"]]`.
-
-2. output - This is a string representing the output of the recipe.
-
-3. outputAmount - This is an integer for the amount of items this recipe outputs.
+|   Value   |    Type    |     Description    | Default |
+|-----------|:----------:|--------------------|:-------:|
+|   input   |2D String Array| The input for the recipe. This is a 2D array for items, meaning it is defined as `[["item1", "item2"], ["item3", "item4"]]`. | **REQUIRED**
+|  output   |   String   | The output of the recipe. | **REQUIRED**
+|outputAmount|  Integer  | The amount of items this recipe outputs. | 1
 
 To add a shaped recipe, you must define a grid of items to use. For help defining items, see [here]().
 
@@ -37,13 +37,13 @@ The line breaks aren't necessary, but they help to visualize the grid of the rec
         ]
     }
 
-Finally, you do not need to define blank spaces in your recipe, they will be filled in automatically. Here is an example of a pickaxe recipe made of copper: 
+Finally, you do not need to define blank spaces in your recipe, they will be filled in automatically. Here is an example of a hoe recipe made of copper: 
 
     {"recipes":
         [
-            "input": [["ingotCopper", "ingotCopper", "ingotCopper"], 
-                      [               "stickWood"                 ],
-                      [               "stickWood"                 ]],
+            "input": [["ingotCopper", "ingotCopper"], 
+                      ["stickWood"                 ],
+                      ["stickWood"                 ]],
             "output": ""
         ]
     }
