@@ -14,7 +14,7 @@ Shapeless recipes have these values:
 |  output   |   String   | The output of the recipe. | **REQUIRED**
 |outputAmount| Integer   | The amount of items this recipe outputs. | 1
 
-For help defining items, see [here]().
+For help defining items, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Shaped-Recipes).
 
 Here is an example of a recipe that takes 2 iron ingot and turns it into 1 gold ingot:
 
@@ -22,7 +22,7 @@ Here is an example of a recipe that takes 2 iron ingot and turns it into 1 gold 
         [
             {
                 "input":["ingotIron", "ingotIron"],
-                "output":["ingotGold"]
+                "output":"ingotGold"
             }
         ]
     }
