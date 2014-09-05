@@ -30,5 +30,6 @@ This will give you a food ingame called "null". That's not very interesting thou
 |  isDrink  |      Boolean     | If this food is a drink. If this value is true, it will perform the drinking animation instead of eating. | false
 |isAlwaysEdible|  Boolean     | If this food is always edible. This means that it can be eaten even when the player is "full." | false
 |oreDictNames|  String Array  | An array of the ore dictionary names to assign to this food. | "food[Name]"
+| flavorText |    String      | An optional string to be shown on the tooltip of the food. Can be formatted with the usual minecraft format codes. | "" (none)
 
 That's all the values for a basic food, but there are some more advanced values for more customized foods. For details on that, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods).
