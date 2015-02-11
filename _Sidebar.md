@@ -6,6 +6,7 @@ ___
       * [Adding foods - Advanced](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods)
       * [Adding icons and lang files](https://github.com/wyldmods/KitchenCraft/wiki/Adding-Icons-and-Lang-Files)
       * [Defining a Color](https://github.com/wyldmods/KitchenCraft/wiki/Defining-a-Color)
+    * [Editing Existing Foods](https://github.com/wyldmods/KitchenCraft/wiki/Editing-Existing-Foods)
     * [Defining an Item](https://github.com/wyldmods/KitchenCraft/wiki/Defining-an-Item)
     * [Adding an Ore Dictionary Registration](https://github.com/wyldmods/KitchenCraft/wiki/Adding-an-Ore-Dictionary-Registration)
     * [Json Tips and Tricks](https://github.com/wyldmods/KitchenCraft/wiki/JSON-Tips-and-Tricks)
