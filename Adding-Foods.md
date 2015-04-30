@@ -33,5 +33,7 @@ This will give you a food ingame called "null". That's not very interesting thou
 | flavorText |    String      | An optional string to be shown on the tooltip of the food. Can be formatted with the usual minecraft format codes. | null
 | container  |    String      | An optional string to be the container item of the food, e.g. a bowl. Will be deposited into the player's inventory when the food is eaten. | null
 |hasCropTexture|  Boolean     | If this option is enabled, the crop block will use custom textures that you define. These textures will be of the format `foodName_cropStage0`, where 0 is the stage of the crop (0-7) | false
+|dimWhitelist|    Boolean     | If this option is enabled, the dims field will act as a whitelist instead of a blacklist. | false
+|   dims     |  Integer Array | An array of dimension IDs that the crop cannot grow in. Use the above dimWhitelist field to make this a whitelist instead. | []
 
 That's all the values for a basic food, but there are some more advanced values for more customized foods. For details on that, see [here](https://github.com/wyldmods/KitchenCraft/wiki/Advanced-Foods).
