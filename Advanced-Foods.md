@@ -11,7 +11,7 @@ Value         |     Type    | Description |  Default  |
 animals       |String array | An array of the names of entities that this food drops from. This uses the entity's simple name, such as "Pig", or "Sheep", or "CaveSpider".| [ ]
 blocks        |String array | An array of the names of blocks that this food drops from. A block name is defined as "name;meta", where name is the string the block is registered under, and the meta is the metadata value of the block in the world. The metadata part is optional (e.g. just "name" is valid) and leaving it out will mean that **ALL** metadata values will drop the item. | [ ]
 minDropped    |   Integer   |The minimum amount of food dropped when the block is broken. Any number 0 and above is valid. | 0
-maxDropped    |   Integer   |The maximum amount of food dropped when the block is broken. Any number above 0 is valid. | 0
+maxDropped    |   Integer   |The maximum amount of food dropped when the block is broken. Number Most Be At Least 0. | 0
 dropChance    |   Decimal   |The chance that a drop will occur at all. This can be used for drops you want to be a very low chance, such as from tree leaves (for jaded ;D) | 1.0
 effects |Custom object array|An array of different effects that the food will give the player when eaten. A table of the effect object's fields is below. | [ ]
 
